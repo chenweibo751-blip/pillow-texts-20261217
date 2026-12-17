@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 """Write the pillow's midnight text to /output/entry.txt.
+Revision: the full stop at the end is the coldest part.
 
 One line, at most 140 characters, ending with a period. The pillow
 keeps receipts: flipped to the cool side at 12:04 a.m., drooled on,
